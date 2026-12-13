@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvPinTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:gravity="center"
+        android:text="@string/pin_title"
+        android:textColor="#1A1A1A"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvPinSubtitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:text="@string/pin_security_subtitle"
+        android:textColor="#666666"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvPinTitle" />
+
+    <TextView
+        android:id="@+id/tvPinDots"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:gravity="center"
+        android:letterSpacing="0.5"
+        android:text="@string/pin_empty_dots"
+        android:textColor="#1A1A1A"
+        android:textSize="32sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvPinSubtitle" />
+
+    <GridLayout
+        android:id="@+id/gridPinKeypad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:columnCount="3"
+        android:gravity="center"
+        android:rowCount="4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvPinDots">
+
+        <Button
+            android:id="@+id/btn1"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_margin="4dp"
+            android:backgroundTint="#F5F5F5"
+            android:text="@string/pin_digit_1"
+            android:textColor="#1A1A1A"
+            android:textSize="24sp"
+            app:cornerRadius="40dp" />
+
+        <Button
+            android:id="@+id/btn2"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_margin="4dp"
+            android:backgroundTint="#F5F5F5"
+            android:text="@string/pin_digit_2"
+            android:textColor="#1A1A1A"
+            android:textSize="24sp"
+            app:cornerRadius="40dp" />
+
+        <Button
+            android:id="@+id/btn3"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_margin="4dp"
+            android:backgroundTint="#F5F5F5"
+            android:text="@string/pin_digit_3"
+            android:textColor="#1A1A1A"
+            android:textSize="24sp"
+            app:cornerRadius="40dp" />
+
+        <Button
+            android:id="@+id/btn4"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_margin="4dp"
+            android:backgroundTint="#F5F5F5"
+            android:text="@string/pin_digit_4"
+            android:textColor="#1A1A1A"
+            android:textSize="24sp"
+            app:cornerRadius="40dp" />
+
+        <Button
+            android:id="@+id/btn5"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_margin="4dp"
+            android:backgroundTint="#F5F5F5"
+            android:text="@string/pin_digit_5"
+            android:textColor="#1A1A1A"
+            android:textSize="24sp"
+            app:cornerRadius="40dp" />
+
+        <Button
+            android:id="@+id/btn6"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_margin="4dp"
+            android:backgroundTint="#F5F5F5"
+            android:text="@string/pin_digit_6"
+            android:textColor="#1A1A1A"
+            android:textSize="24sp"
+            app:cornerRadius="40dp" />
+
+        <Button
+            android:id="@+id/btn7"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_margin="4dp"
+            android:backgroundTint="#F5F5F5"
+            android:text="@string/pin_digit_7"
+            android:textColor="#1A1A1A"
+            android:textSize="24sp"
+            app:cornerRadius="40dp" />
+
+        <Button
+            android:id="@+id/btn8"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_margin="4dp"
+            android:backgroundTint="#F5F5F5"
+            android:text="@string/pin_digit_8"
+            android:textColor="#1A1A1A"
+            android:textSize="24sp"
+            app:cornerRadius="40dp" />
+
+        <Button
+            android:id="@+id/btn9"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_margin="4dp"
+            android:backgroundTint="#F5F5F5"
+            android:text="@string/pin_digit_9"
+            android:textColor="#1A1A1A"
+            android:textSize="24sp"
+            app:cornerRadius="40dp" />
+
+        <Space
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_margin="4dp" />
+
+        <Button
+            android:id="@+id/btn0"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_margin="4dp"
+            android:backgroundTint="#F5F5F5"
+            android:text="@string/pin_digit_0"
+            android:textColor="#1A1A1A"
+            android:textSize="24sp"
+            app:cornerRadius="40dp" />
+
+        <Button
+            android:id="@+id/btnDelete"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_margin="4dp"
+            android:backgroundTint="#F5F5F5"
+            android:contentDescription="@string/pin_delete_description"
+            android:text="@string/pin_delete"
+            android:textColor="#1A1A1A"
+            android:textSize="18sp"
+            app:cornerRadius="40dp" />
+    </GridLayout>
+
+    <TextView
+        android:id="@+id/tvForgotPin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="8dp"
+        android:text="@string/pin_forgot"
+        android:textColor="#6200EE"
+        app:layout_constraintBottom_toTopOf="@id/ivFingerprint"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:id="@+id/ivFingerprint"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginBottom="24dp"
+        android:contentDescription="@string/pin_fingerprint_description"
+        android:src="@android:drawable/ic_lock_idle_lock"
+        android:tint="#6200EE"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

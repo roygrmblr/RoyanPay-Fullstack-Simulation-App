@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bca_blue">#0066AE</color>
+    <color name="bca_light_blue">#E6F0FA</color>
+    <color name="wondr_green">#D1F042</color>
+    <color name="wondr_bg">#F5F7FA</color>
+    <color name="text_dark">#1A1A1A</color>
+</resources>
