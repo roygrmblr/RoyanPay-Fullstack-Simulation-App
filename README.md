@@ -1,4 +1,4 @@
-# RoyanPay - Fullstack Simulation Mobile Banking App
+<img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/e690a276-e41c-4171-9701-4ff9603789cd" /># RoyanPay - Fullstack Simulation Mobile Banking App
 
 Aplikasi simulasi mobile banking modern yang dibangun 100% menggunakan **Java Native Android** tanpa *third-party UI library* (kecuali Material Components).
 
@@ -15,7 +15,15 @@ Aplikasi simulasi mobile banking modern yang dibangun 100% menggunakan **Java Na
 - **Screenshot Protection** (FLAG_SECURE).
 
 ## 📸 Tampilan
-*(Taruh screenshot aplikasi kamu di sini)*
+*<img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/90704e2b-c53e-4c09-91b2-feff2f43065f" />*
+*<img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/70418278-41f5-4543-aa9f-26f2133e8e69" />*
+*<img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/07c602b1-6d74-4da0-9dcf-3067b35b6602" />*
+*<img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/70027523-743d-40dd-92da-c01a5fd38826" />*
+*<img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/abe6b633-63ab-4518-b3e0-9a6b57600d76" />*
+
+
+
+
 
 ## 🛠️ Teknologi yang Digunakan
 - Java
